@@ -1,6 +1,6 @@
 # Planilhas gratuitas de finanças pessoais — Moedux
 
-Dez modelos em CSV e quatro modelos Excel reais (`.xlsx`, com fórmulas vivas), em português do Brasil, para organizar o dinheiro sem cadastro e sem planilha paga. Baixe, abra no Excel, LibreOffice ou Google Sheets e substitua os dados de exemplo pelos seus.
+Dez modelos em CSV e cinco modelos Excel reais (`.xlsx`, com fórmulas vivas), em português do Brasil, para organizar o dinheiro sem cadastro e sem planilha paga. Baixe, abra no Excel, LibreOffice ou Google Sheets e substitua os dados de exemplo pelos seus.
 
 Os arquivos usam `;` como separador e vírgula como decimal — o formato padrão do Excel em pt-BR.
 
@@ -13,11 +13,12 @@ Os arquivos usam `;` como separador e vírgula como decimal — o formato padrã
 | **Férias em Excel (.xlsx)** | Férias brutas com o terço dentro, abono isento de 10 dias, INSS e IRRF | [planilha-ferias.xlsx](planilha-ferias.xlsx) · [ver modelo comentado](https://www.moedux.com/planilhas/ferias?utm_source=github&utm_medium=lead_magnet&utm_campaign=ferias-xlsx) |
 | **Rescisão em Excel (.xlsx)** | As quatro formas de saída (sem justa causa, pedido, acordo e justa causa) com as verbas e os descontos | [planilha-rescisao.xlsx](planilha-rescisao.xlsx) · [ver as regras](https://www.moedux.com/calculadoras/rescisao?utm_source=github&utm_medium=lead_magnet&utm_campaign=rescisao-xlsx) |
 | **Fluxo de caixa pessoal em Excel (.xlsx)** | 365 dias de saldo projetado e a data em que o dinheiro acaba, dia a dia | [planilha-fluxo-de-caixa-pessoal.xlsx](planilha-fluxo-de-caixa-pessoal.xlsx) · [ver modelo comentado](https://www.moedux.com/planilhas/fluxo-de-caixa-pessoal?utm_source=github&utm_medium=lead_magnet&utm_campaign=fluxo-xlsx) |
+| **Controle financeiro do casal em Excel (.xlsx)** | **Divisão 50/50, proporcional ou percentual combinado, quem transfere para quem, data do Mar Vermelho do casal e aba de Metas** | [planilha-controle-financeiro-casal.xlsx](planilha-controle-financeiro-casal.xlsx) · [ver modelo comentado](https://www.moedux.com/planilhas/controle-financeiro-casal?utm_source=github&utm_medium=lead_magnet&utm_campaign=planilha-casal-xlsx) |
 | Controle financeiro | Receitas, despesas fixas e variáveis com totais e saldo do mês | [planilha-controle-financeiro.csv](planilha-controle-financeiro.csv) |
 | Gastos mensais | Acompanhar para onde vai o dinheiro mês a mês | [planilha-gastos-mensais.csv](planilha-gastos-mensais.csv) |
 | Gastos pessoais | Separar despesas individuais por categoria | [planilha-gastos-pessoais.csv](planilha-gastos-pessoais.csv) |
 | Planejamento financeiro | Objetivos, prazos e prioridades | [planilha-planejamento-financeiro.csv](planilha-planejamento-financeiro.csv) |
-| Controle financeiro do casal | Receitas e despesas com responsável por cada item | [planilha-controle-financeiro-casal.csv](planilha-controle-financeiro-casal.csv) |
+| Controle financeiro do casal | Receitas e despesas com responsável por cada item | [planilha-controle-financeiro-casal.csv](planilha-controle-financeiro-casal.csv) · [teste do casal em 2 minutos, com as respostas dos dois](https://www.moedux.com/guias/conta-conjunta-ou-separada?utm_source=github&utm_medium=lead_magnet&utm_campaign=couple-quiz) |
 | Orçamento mensal | Comparar Planejado e Realizado, com diferença e totais automáticos | [planilha-orcamento-mensal.csv](planilha-orcamento-mensal.csv) · [ver modelo comentado](https://www.moedux.com/planilhas/orcamento-mensal?utm_source=github&utm_medium=lead_magnet&utm_campaign=orcamento-mensal) |
 | Gastos fixos | Separar Contas Fixas do Gasto Variável e calcular quanto da renda já está comprometida | [planilha-gastos-fixos.csv](planilha-gastos-fixos.csv) · [ver modelo comentado](https://www.moedux.com/planilhas/gastos-fixos?utm_source=github&utm_medium=lead_magnet&utm_campaign=gastos-fixos) |
 

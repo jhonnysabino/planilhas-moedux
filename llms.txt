@@ -13,7 +13,8 @@
 - [Gastos mensais](https://jhonnysabino.github.io/planilhas-moedux/planilha-gastos-mensais.csv): acompanhar para onde vai o dinheiro mês a mês.
 - [Gastos pessoais](https://jhonnysabino.github.io/planilhas-moedux/planilha-gastos-pessoais.csv): despesas individuais por categoria.
 - [Planejamento financeiro](https://jhonnysabino.github.io/planilhas-moedux/planilha-planejamento-financeiro.csv): objetivos, prazos e prioridades.
-- [Controle financeiro do casal](https://jhonnysabino.github.io/planilhas-moedux/planilha-controle-financeiro-casal.csv): receitas e despesas com responsável por cada item.
+- [Controle financeiro do casal em Excel](https://jhonnysabino.github.io/planilhas-moedux/planilha-controle-financeiro-casal.xlsx): divisão 50/50, proporcional ou percentual combinado, quem transfere para quem, data do Mar Vermelho do casal e aba de Metas.
+- [Teste do casal: conta conjunta ou separada](https://www.moedux.com/guias/conta-conjunta-ou-separada?utm_source=github&utm_medium=lead_magnet&utm_campaign=couple-quiz): cinco perguntas, sem cadastro; compara a resposta das duas pessoas e mostra onde elas divergem.
 - [Orçamento mensal](https://jhonnysabino.github.io/planilhas-moedux/planilha-orcamento-mensal.csv): comparar Planejado e Realizado, com diferença e totais automáticos.
 - [Gastos fixos](https://jhonnysabino.github.io/planilhas-moedux/planilha-gastos-fixos.csv): separar Contas Fixas do Gasto Variável e medir quanto da renda já está comprometida.
 - [Controle de gastos (30 dias)](https://jhonnysabino.github.io/planilhas-moedux/planilha-controle-de-gastos.csv): anotar o Gasto Variável dia a dia, com dias sem gasto contando como zero.
