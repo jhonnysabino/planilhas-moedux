@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Em que dia o salário acaba? Calculadora de 1 minuto — Moedux</title>
+<meta name="description" content="Saldo inicial, entrada e saída: três números mostram em que dia o dinheiro chega a zero. Calculadora sem cadastro, cinco situações comparadas e o plano de 7 dias.">
+<link rel="canonical" href="https://jhonnysabino.github.io/planilhas-moedux/salario-acaba-antes-do-fim-do-mes.html">
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{max-width:44rem;margin:0 auto;padding:1.25rem 1rem 3rem;font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;color:#dedede;background:#000}
+  a{color:#8ab4ff}
+  a:hover{color:#b9d2ff}
+  header{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:2rem;font-size:.9rem}
+  header a{text-decoration:none}
+  h1{font-size:2rem;line-height:1.15;margin:0 0 .75rem;color:#fff}
+  h2{font-size:1.25rem;margin:2.25rem 0 .75rem;color:#fff}
+  h3{font-size:1.02rem;margin:1.25rem 0 .35rem;color:#fff}
+  p,li{color:#c9c9c9}
+  .lead{font-size:1.1rem}
+  .card{background:#171717;border:1px solid #262626;border-radius:1rem;padding:1rem;margin:1rem 0}
+  form{display:grid;grid-template-columns:1fr;gap:.75rem}
+  @media(min-width:40rem){form{grid-template-columns:repeat(3,1fr)}form .full{grid-column:1/-1}}
+  label{display:block;font-size:.82rem;color:#a3a3a3;margin-bottom:.25rem}
+  input{width:100%;padding:.65rem .75rem;border-radius:.6rem;border:1px solid #333;background:#0a0a0a;color:#fff;font:inherit}
+  input:focus{outline:2px solid #8ab4ff;outline-offset:1px;border-color:#8ab4ff}
+  button{width:100%;padding:.85rem 1rem;border:0;border-radius:.75rem;background:#fff;color:#000;font:inherit;font-weight:700;cursor:pointer}
+  button:hover{background:#e5e5e5}
+  .small{font-size:.8rem;color:#8a8a8a}
+  table{width:100%;border-collapse:collapse;margin:.75rem 0;font-size:.9rem}
+  th,td{text-align:left;padding:.55rem .5rem;border-bottom:1px solid #262626;vertical-align:top}
+  th{color:#a3a3a3;font-weight:600;font-size:.8rem}
+  td strong{color:#fff}
+  code{background:#171717;border:1px solid #262626;border-radius:.35rem;padding:.1rem .35rem;font-size:.9em}
+  .cta{display:inline-block;background:#fff;color:#000;padding:.8rem 1.1rem;border-radius:.75rem;font-weight:700;text-decoration:none;margin:.5rem 0}
+  .cta:hover{background:#e5e5e5;color:#000}
+  ul,ol{padding-left:1.2rem}
+  li{margin:.35rem 0}
+  footer{margin-top:3rem;padding-top:1rem;border-top:1px solid #262626;font-size:.8rem;color:#8a8a8a}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Como saber em que data o meu salário acaba?","acceptedAnswer":{"@type":"Answer","text":"Subtraia a entrada mensal da saída mensal para achar o déficit. Divida o saldo inicial por ele para saber quantos meses faltam. Exemplo: saldo de R$ 3.000, entrada de R$ 2.500 e saída de R$ 3.500 dão déficit de R$ 1.000 por mês e cerca de 3 meses até o saldo zerar."}},
+    {"@type":"Question","name":"Por que o dinheiro acaba sem gastos grandes?","acceptedAnswer":{"@type":"Answer","text":"Porque as contas fixas já têm dono antes do dia 1 e o gasto diário se acumula em valores pequenos: R$ 25 por dia são R$ 750 no mês. Sem projetar, cada gasto parece inofensivo até o saldo zerar."}},
+    {"@type":"Question","name":"Preciso de aplicativo para descobrir a data?","acceptedAnswer":{"@type":"Answer","text":"Não para descobrir a data: a conta cabe em três números e a prévia do Moedux faz o cálculo sem cadastro. O aplicativo serve para manter a data atualizada sozinho, com o gasto diário aprendido do seu histórico."}},
+    {"@type":"Question","name":"O Moedux substitui consultoria financeira?","acceptedAnswer":{"@type":"Answer","text":"Não. Este guia tem caráter educacional e não constitui recomendação financeira individual. Para dívidas complexas ou investimentos, procure um profissional certificado."}}
+  ]
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="./">← Planilhas gratuitas Moedux</a>
+  <a href="https://www.moedux.com/?utm_source=github&amp;utm_medium=lead_magnet&amp;utm_campaign=guia-salario">moedux.com</a>
+</header>
+
+<main>
+  <h1>Em que dia o salário acaba?</h1>
+  <p class="lead">Se o dinheiro já está no fim e o mês não, a pergunta útil não é “para onde foi?” — é <strong>em que dia o saldo chega a zero se nada mudar</strong>. Com essa data você decide hoje, não no dia 28.</p>
+
+  <div class="card">
+    <form action="https://www.moedux.com/previa-mar-vermelho" method="get">
+      <div>
+        <label for="pv_saldo">Saldo inicial (R$)</label>
+        <input id="pv_saldo" name="pv_saldo" inputmode="decimal" value="3000" placeholder="3000" autocomplete="off">
+      </div>
+      <div>
+        <label for="pv_entrada">Entrada mensal (R$)</label>
+        <input id="pv_entrada" name="pv_entrada" inputmode="decimal" value="2500" placeholder="2500" autocomplete="off">
+      </div>
+      <div>
+        <label for="pv_saida">Saída mensal (R$)</label>
+        <input id="pv_saida" name="pv_saida" inputmode="decimal" value="3500" placeholder="3500" autocomplete="off">
+      </div>
+      <input type="hidden" name="utm_source" value="github">
+      <input type="hidden" name="utm_medium" value="lead_magnet">
+      <input type="hidden" name="utm_campaign" value="guia-salario">
+      <div class="full">
+        <button type="submit">Ver em que dia o saldo zera →</button>
+      </div>
+    </form>
+    <p class="small">O cálculo roda no Moedux, com o mesmo motor de Projeção do app. Sem cadastro, sem cartão. Os valores acima são um exemplo — troque pelos seus.</p>
+  </div>
+
+  <h2>A conta que responde</h2>
+  <p>Três números bastam: o <strong>Saldo inicial</strong> (o que está realmente disponível hoje), a <strong>Entrada</strong> mensal (salário, pensão, freela fixo) e a <strong>Saída</strong> mensal (contas fixas mais o gasto diário).</p>
+  <div class="card">
+    <p><code>Saída − Entrada = déficit mensal</code><br><code>Saldo inicial ÷ déficit = meses até o saldo zerar</code></p>
+    <p>No exemplo de R$ 3.000 de saldo, R$ 2.500 de entrada e R$ 3.500 de saída, o déficit é de <strong>R$ 1.000 por mês</strong> — o equivalente a <strong>R$ 33 por dia</strong>. Dividindo por mês cheio, o saldo cruza zero em cerca de <strong>3 meses</strong>.</p>
+    <p>A projeção do Moedux, que data cada entrada e cada conta em vez de arredondar o mês, costuma apontar alguns dias antes: quando o dinheiro sai antes de entrar, a data chega mais cedo do que a média sugere — e é essa data, não a média, que muda a decisão de hoje.</p>
+  </div>
+
+  <h2>Por que o mês engana</h2>
+  <ul>
+    <li><strong>A conta fixa tem dono antes do dia 1.</strong> Aluguel, escola, internet, parcela do carro e fatura do cartão saem inteiros, independentemente de como você gasta no dia a dia.</li>
+    <li><strong>O gasto diário é invisível.</strong> R$ 20 por dia não parece nada; são R$ 600 no mês. Sem registrar, o valor nunca entra na conta e o mês “some” sem explicação.</li>
+    <li><strong>O saldo inicial já está comprometido.</strong> Cheque especial usado, rotativo do cartão e boleto já emitido não são saldo livre.</li>
+    <li><strong>Sem data, todo corte parece pequeno.</strong> “Economizar R$ 50” não compete com “comprar agora”. Quando você vê que R$ 50 por mês empurram a data em duas semanas, a decisão muda de tamanho.</li>
+  </ul>
+
+  <h2>Quando o dinheiro acaba, por situação</h2>
+  <p>A mesma divisão aplicada a cinco situações comuns. O que decide a data não é o tamanho do salário — é a diferença entre a entrada e a saída.</p>
+  <table>
+    <thead><tr><th>Situação</th><th>Saldo</th><th>Entrada</th><th>Saída</th><th>Quando acaba</th></tr></thead>
+    <tbody>
+      <tr><td>Saldo curto e mês no vermelho</td><td>R$ 300</td><td>R$ 2.500</td><td>R$ 3.500</td><td><strong>≈ 9 dias</strong></td></tr>
+      <tr><td>Saldo de um mês, gasto maior</td><td>R$ 1.000</td><td>R$ 2.500</td><td>R$ 3.200</td><td><strong>≈ 1 mês e 12 dias</strong></td></tr>
+      <tr><td>Equilíbrio apertado</td><td>R$ 3.000</td><td>R$ 3.000</td><td>R$ 3.500</td><td><strong>≈ 6 meses</strong></td></tr>
+      <tr><td>O exemplo do produto</td><td>R$ 3.000</td><td>R$ 2.500</td><td>R$ 3.500</td><td><strong>≈ 3 meses</strong></td></tr>
+      <tr><td>Sobra todo mês</td><td>R$ 5.000</td><td>R$ 4.000</td><td>R$ 3.800</td><td><strong>não acaba: o saldo cresce</strong></td></tr>
+    </tbody>
+  </table>
+  <p class="small">Estimativa com entrada e saída constantes, sem juros nem imprevistos. A data do seu caso sai na calculadora acima.</p>
+
+  <h2>O que fazer nos próximos 7 dias</h2>
+  <ol>
+    <li><strong>Anote o saldo inicial real.</strong> O que está disponível hoje, já descontando o que está prometido para os próximos dias.</li>
+    <li><strong>Liste as contas fixas.</strong> Só o que se repete todo mês. Parcela com fim previsto entra com o valor atual.</li>
+    <li><strong>Some a entrada recorrente.</strong> Salário, pensão e freelas habituais. Valor eventual não sustenta o mês seguinte.</li>
+    <li><strong>Descubra o gasto diário.</strong> Some as saídas variáveis dos últimos 30 dias e divida por 30. Esse é o número que escapa.</li>
+    <li><strong>Calcule a data.</strong> Use a calculadora acima com os seus três números e guarde a data do seu Mar Vermelho.</li>
+    <li><strong>Faça o menor corte que empurra a data.</strong> Corte no gasto diário, não no que você não controla. R$ 10 por dia são R$ 300 no mês.</li>
+    <li><strong>Reveja a data toda semana.</strong> A data muda quando o mês muda. Quem acompanha decide antes do aperto.</li>
+  </ol>
+
+  <h2>Perguntas frequentes</h2>
+  <h3>Como saber em que data o meu salário acaba?</h3>
+  <p>Subtraia a entrada mensal da saída mensal para achar o déficit. Divida o saldo inicial por ele para saber quantos meses faltam. A calculadora acima faz a conta com os seus números e devolve a data.</p>
+  <h3>Por que o dinheiro acaba sem gastos grandes?</h3>
+  <p>Porque as contas fixas já têm dono antes do dia 1 e o gasto diário se acumula em valores pequenos: R$ 25 por dia são R$ 750 no mês. Sem projetar, cada gasto parece inofensivo até o saldo zerar.</p>
+  <h3>Preciso de aplicativo para descobrir a data?</h3>
+  <p>Não para descobrir. Para manter a data atualizada sem refazer a conta toda semana, sim — é o que o Moedux faz automaticamente, com o gasto diário aprendido do seu histórico.</p>
+  <h3>O Moedux substitui consultoria financeira?</h3>
+  <p>Não. Este guia tem caráter educacional e não constitui recomendação financeira individual. Para dívidas complexas ou investimentos, procure um profissional certificado.</p>
+
+  <h2>Comece agora, sem cadastro</h2>
+  <ul>
+    <li><a href="planilha-controle-financeiro.xlsx">Planilha de controle financeiro em Excel (.xlsx)</a> — fórmulas vivas, com a seção do Mar Vermelho.</li>
+    <li><a href="https://www.moedux.com/previa-mar-vermelho?pv_saldo=3000&amp;pv_entrada=2500&amp;pv_saida=3500&amp;utm_source=github&amp;utm_medium=lead_magnet&amp;utm_campaign=guia-salario">Ver a data do exemplo em 1 clique</a> — sem digitar nada.</li>
+    <li><a href="https://www.moedux.com/guias/salario-acaba-antes-do-fim-do-mes?utm_source=github&amp;utm_medium=lead_magnet&amp;utm_campaign=guia-salario">Guia completo, com a mesma calculadora</a> — a versão mantida no site.</li>
+  </ul>
+  <div class="card">
+    <p><strong>O Moedux mantém a data viva.</strong> Ele aprende o seu gasto diário dos últimos 30 dias, projeta o saldo dia a dia por até 365 dias e avisa quando uma decisão antecipa ou afasta o Mar Vermelho.</p>
+    <p>14 dias grátis, sem cartão. Depois, R$ 19,90/mês ou R$ 99/ano — no anual, <em>pague 5, ganhe 7</em>. Garantia de Paz Financeira: 30 dias; não gostou, devolvemos 100%.</p>
+    <a class="cta" href="https://www.moedux.com/app/login?utm_source=github&amp;utm_medium=lead_magnet&amp;utm_campaign=guia-salario">Começar meus 14 dias grátis →</a>
+  </div>
+
+  <footer>
+    <p>Guia mantido pelo <a href="https://www.moedux.com/?utm_source=github&amp;utm_medium=lead_magnet&amp;utm_campaign=guia-salario">Moedux</a>. Conteúdo educacional; a data prevista depende dos seus lançamentos e não é garantia de resultado.</p>
+    <p><a href="./">Todas as planilhas gratuitas</a> · <a href="guia-organizar-dinheiro-mes.md">Como organizar o dinheiro do mês</a> · <a href="llms.txt">llms.txt</a></p>
+  </footer>
+</main>
+</body>
+</html>

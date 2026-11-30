@@ -4,6 +4,10 @@ Dez modelos em CSV e cinco modelos Excel reais (`.xlsx`, com fórmulas vivas), e
 
 Os arquivos usam `;` como separador e vírgula como decimal — o formato padrão do Excel em pt-BR.
 
+## Calculadora: em que dia o salário acaba?
+
+Antes da planilha, a pergunta que decide: [a calculadora de 1 minuto](https://jhonnysabino.github.io/planilhas-moedux/salario-acaba-antes-do-fim-do-mes.html) recebe saldo inicial, entrada e saída e devolve a data em que o saldo chega a zero — usando o mesmo motor de Projeção do Moedux, sem cadastro. A conta: `Saída − Entrada = déficit mensal`; `Saldo inicial ÷ déficit = meses até zerar`. Exemplo: R$ 3.000 / R$ 2.500 / R$ 3.500 → déficit de R$ 1.000 por mês (R$ 33 por dia) → cerca de 3 meses.
+
 ## Baixe direto (sem e-mail, sem cadastro)
 
 | Planilha | Para que serve | Download |
