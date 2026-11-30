@@ -1,8 +1,14 @@
 # Planilhas gratuitas de finanças pessoais — Moedux
 
-Dez modelos em CSV e cinco modelos Excel reais (`.xlsx`, com fórmulas vivas), em português do Brasil, para organizar o dinheiro sem cadastro e sem planilha paga. Baixe, abra no Excel, LibreOffice ou Google Sheets e substitua os dados de exemplo pelos seus.
+Dez modelos em CSV, seis modelos Excel reais (`.xlsx`, com fórmulas vivas) e o Planner Financeiro 2027 em PDF, em português do Brasil, para organizar o dinheiro sem cadastro e sem planilha paga. Baixe, abra no Excel, LibreOffice ou Google Sheets — ou imprima o planner — e substitua os dados de exemplo pelos seus.
 
 Os arquivos usam `;` como separador e vírgula como decimal — o formato padrão do Excel em pt-BR.
+
+## Planner Financeiro 2027 para imprimir
+
+Quinze páginas A4, uma folha por mês de 2027, em preto e branco: entradas, contas fixas, a grade dos 31 dias e o fechamento do mês. É grátis e não pede cadastro.
+
+[**Baixar o Planner Financeiro 2027 (PDF)**](planner-financeiro-2027.pdf) · [ver o planner e a planilha na mesma página](https://www.moedux.com/planilhas/controle-financeiro-pessoal?utm_source=github&utm_medium=repo&utm_campaign=planner-2027)
 
 ## Calculadora: em que dia o salário acaba?
 
@@ -12,6 +18,7 @@ Antes da planilha, a pergunta que decide: [a calculadora de 1 minuto](https://jh
 
 | Planilha | Para que serve | Download |
 |---|---|---|
+| **Planner Financeiro 2027 (PDF)** | **15 páginas A4, uma por mês de 2027, para imprimir e preencher à mão** | [planner-financeiro-2027.pdf](planner-financeiro-2027.pdf) · [ver a página](https://www.moedux.com/planilhas/controle-financeiro-pessoal?utm_source=github&utm_medium=repo&utm_campaign=planner-2027) |
 | **Controle financeiro em Excel (.xlsx)** | **Arquivo Excel real, com fórmulas vivas: totais, saldo, gasto diário e dias até o Mar Vermelho** | [planilha-controle-financeiro.xlsx](planilha-controle-financeiro.xlsx) · [ver modelo comentado](https://www.moedux.com/planilhas/controle-financeiro-pessoal-excel?utm_source=github&utm_medium=lead_magnet&utm_campaign=planilha-xlsx) |
 | **13º salário em Excel (.xlsx)** | **As duas parcelas com INSS e IRRF de 2026, e quantos meses do seu déficit mensal o 13º cobre** | [planilha-decimo-terceiro.xlsx](planilha-decimo-terceiro.xlsx) · [ver modelo comentado](https://www.moedux.com/planilhas/decimo-terceiro?utm_source=github&utm_medium=lead_magnet&utm_campaign=decimo-terceiro-xlsx) |
 | **Férias em Excel (.xlsx)** | Férias brutas com o terço dentro, abono isento de 10 dias, INSS e IRRF | [planilha-ferias.xlsx](planilha-ferias.xlsx) · [ver modelo comentado](https://www.moedux.com/planilhas/ferias?utm_source=github&utm_medium=lead_magnet&utm_campaign=ferias-xlsx) |

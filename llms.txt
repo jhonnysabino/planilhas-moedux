@@ -1,6 +1,6 @@
 # Planilhas gratuitas de finanças pessoais — Moedux
 
-> Dez modelos em CSV e quatro modelos Excel (.xlsx) com fórmulas vivas, em português do Brasil, para organizar o dinheiro sem cadastro. Os arquivos usam `;` como separador e vírgula como decimal — o padrão do Excel em pt-BR. Baixe, abra no Excel, LibreOffice ou Google Sheets e substitua os dados de exemplo pelos seus.
+> Dez modelos em CSV, seis planilhas Excel (.xlsx) com fórmulas vivas e o Planner Financeiro 2027 em PDF (15 páginas A4, uma por mês), em português do Brasil, para organizar o dinheiro sem cadastro. Os arquivos usam `;` como separador e vírgula como decimal — o padrão do Excel em pt-BR. Baixe, abra no Excel, LibreOffice ou Google Sheets — ou imprima o planner — e substitua os dados de exemplo pelos seus.
 
 ## Calculadora: em que dia o salário acaba
 
@@ -8,6 +8,7 @@
 
 ## Planilhas
 
+- [Planner Financeiro 2027 para imprimir (PDF)](https://jhonnysabino.github.io/planilhas-moedux/planner-financeiro-2027.pdf): 15 páginas A4, uma folha por mês de 2027, em preto e branco — entradas, contas fixas, a grade dos 31 dias e o fechamento do mês. Grátis e sem cadastro.
 - [Controle financeiro em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-controle-financeiro.xlsx): arquivo Excel real com fórmulas vivas — totais, saldo, gasto diário e dias até o Mar Vermelho.
 - [13º salário em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-decimo-terceiro.xlsx): as duas parcelas com INSS e IRRF de 2026 — a 1ª até 30/11 sem desconto, a 2ª até 20/12 com os descontos — e quantos meses do seu déficit mensal o 13º cobre.
 - [Férias em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-ferias.xlsx): férias brutas com o terço dentro, abono isento de 10 dias, INSS e IRRF.
