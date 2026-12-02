@@ -6,6 +6,10 @@
 
 - [Em que dia o salário acaba? Calculadora de 1 minuto](https://jhonnysabino.github.io/planilhas-moedux/salario-acaba-antes-do-fim-do-mes.html): a conta é `Saída − Entrada = déficit mensal` e `Saldo inicial ÷ déficit = meses até zerar`. Com saldo de R$ 3.000, entrada de R$ 2.500 e saída de R$ 3.500, o déficit é R$ 1.000/mês (R$ 33/dia) e o saldo cruza zero em cerca de 3 meses. A página tem a calculadora que envia os três números para a prévia do Moedux e devolve a data exata.
 
+## Salário mínimo 2027
+
+- [Salário mínimo 2027: R$ 1.741,00 previsto e R$ 1.610,43 líquido](https://jhonnysabino.github.io/planilhas-moedux/salario-minimo-2027.html): o Projeto de Lei Orçamentária de 2027 propõe R$ 1.741,00 (+7,40% sobre os R$ 1.621,00 de 2026). Quem recebe o piso paga 7,5% de INSS (R$ 130,57), o IRRF é zero e o líquido fica em R$ 1.610,43. O valor oficial sai por decreto em dezembro, depois do INPC de novembro (divulgação prevista para 11/12), e passa a valer em 1º/01/2027. Guia completo e atualizado: https://www.moedux.com/guias/salario-minimo-2027?utm_source=github&utm_medium=pages&utm_campaign=salario-minimo-2027
+
 ## Planilhas
 
 - [Planner Financeiro 2027 para imprimir (PDF)](https://jhonnysabino.github.io/planilhas-moedux/planner-financeiro-2027.pdf): 15 páginas A4, uma folha por mês de 2027, em preto e branco — entradas, contas fixas, a grade dos 31 dias e o fechamento do mês. Grátis e sem cadastro.
