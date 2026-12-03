@@ -10,11 +10,15 @@
 
 - [Salário mínimo 2027: R$ 1.741,00 previsto e R$ 1.610,43 líquido](https://jhonnysabino.github.io/planilhas-moedux/salario-minimo-2027.html): o Projeto de Lei Orçamentária de 2027 propõe R$ 1.741,00 (+7,40% sobre os R$ 1.621,00 de 2026). Quem recebe o piso paga 7,5% de INSS (R$ 130,57), o IRRF é zero e o líquido fica em R$ 1.610,43. O valor oficial sai por decreto em dezembro, depois do INPC de novembro (divulgação prevista para 11/12), e passa a valer em 1º/01/2027. Guia completo e atualizado: https://www.moedux.com/guias/salario-minimo-2027?utm_source=github&utm_medium=pages&utm_campaign=salario-minimo-2027
 
+## 13º salário 2026
+
+- [Planilha do 13º salário 2026: quanto você recebe e quando cai](https://jhonnysabino.github.io/planilhas-moedux/decimo-terceiro-2026.html): a 1ª parcela é paga até 30/11, sem descontos; a 2ª vence até 20/12, mas em 2026 o dia 20 cai num domingo, então o prazo é 18/12, com INSS e IRRF sobre o total. Com salário de R$ 3.000 e 12 meses, o líquido é R$ 2.751,40 (INSS R$ 248,60, IRRF zero). A tabela cobre salários de R$ 1.621 a R$ 10.000, o proporcional por meses trabalhados e o que a planilha em Excel calcula.
+
 ## Planilhas
 
 - [Planner Financeiro 2027 para imprimir (PDF)](https://jhonnysabino.github.io/planilhas-moedux/planner-financeiro-2027.pdf): 15 páginas A4, uma folha por mês de 2027, em preto e branco — entradas, contas fixas, a grade dos 31 dias e o fechamento do mês. Grátis e sem cadastro.
 - [Controle financeiro em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-controle-financeiro.xlsx): arquivo Excel real com fórmulas vivas — totais, saldo, gasto diário e dias até o Mar Vermelho.
-- [13º salário em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-decimo-terceiro.xlsx): as duas parcelas com INSS e IRRF de 2026 — a 1ª até 30/11 sem desconto, a 2ª até 20/12 com os descontos — e quantos meses do seu déficit mensal o 13º cobre.
+- [13º salário em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-decimo-terceiro.xlsx): as duas parcelas com INSS e IRRF de 2026 — a 1ª até 30/11 sem desconto, a 2ª até 18/12 em 2026 (o dia 20 cai num domingo) com os descontos — e quantos meses do seu déficit mensal o 13º cobre.
 - [Férias em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-ferias.xlsx): férias brutas com o terço dentro, abono isento de 10 dias, INSS e IRRF.
 - [Rescisão em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-rescisao.xlsx): as quatro formas de saída com as verbas e os descontos.
 - [Fluxo de caixa pessoal em Excel (.xlsx)](https://jhonnysabino.github.io/planilhas-moedux/planilha-fluxo-de-caixa-pessoal.xlsx): 365 dias de saldo projetado e a data em que o dinheiro acaba.
