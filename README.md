@@ -14,6 +14,10 @@ Quinze páginas A4, uma folha por mês de 2027, em preto e branco: entradas, con
 
 Antes da planilha, a pergunta que decide: [a calculadora de 1 minuto](https://jhonnysabino.github.io/planilhas-moedux/salario-acaba-antes-do-fim-do-mes.html) recebe saldo inicial, entrada e saída e devolve a data em que o saldo chega a zero — usando o mesmo motor de Projeção do Moedux, sem cadastro. A conta: `Saída − Entrada = déficit mensal`; `Saldo inicial ÷ déficit = meses até zerar`. Exemplo: R$ 3.000 / R$ 2.500 / R$ 3.500 → déficit de R$ 1.000 por mês (R$ 33 por dia) → cerca de 3 meses.
 
+## 13º salário 2026
+
+[**Planilha do 13º 2026: quanto você recebe e quando cai**](decimo-terceiro-2026.html) — as duas parcelas, o INSS e o IRRF de 2026, a tabela de líquido de R$ 1.621 a R$ 10.000 e o prazo da 2ª parcela (18/12, porque o dia 20 cai num domingo). O arquivo `.xlsx` calcula o proporcional e está logo abaixo, sem cadastro.
+
 ## Baixe direto (sem e-mail, sem cadastro)
 
 | Planilha | Para que serve | Download |
