@@ -2,6 +2,12 @@
 
 Dez modelos em CSV, seis modelos Excel reais (`.xlsx`, com fórmulas vivas) e o Planner Financeiro 2027 em PDF, em português do Brasil, para organizar o dinheiro sem cadastro e sem planilha paga. Baixe, abra no Excel, LibreOffice ou Google Sheets — ou imprima o planner — e substitua os dados de exemplo pelos seus.
 
+## 13º salário 2026: quanto chega líquido e quando cai
+
+Veja as duas parcelas com INSS e IRRF e calcule o seu proporcional. A planilha Excel grátis mostra quanto a 2ª parcela deixa e quantos meses do seu déficit ela cobre — sem cadastro. Em 2026, a 2ª parcela vence em **18 de dezembro** (o prazo legal cai no domingo, dia 20).
+
+[**Calcular meu 13º e baixar a planilha grátis →**](https://www.moedux.com/planilhas/decimo-terceiro?utm_source=github&utm_medium=repo&utm_campaign=13o-2026)
+
 ## Kit Financeiro 2027 completo
 
 Prefere baixar tudo de uma vez? O kit reúne **13 planilhas Excel**, o **Planner Financeiro 2027 em PDF** e o arquivo **Comece Aqui** — download imediato, sem cadastro nem cartão.
@@ -19,10 +25,6 @@ Quinze páginas A4, uma folha por mês de 2027, em preto e branco: entradas, con
 ## Calculadora: em que dia o salário acaba?
 
 Antes da planilha, a pergunta que decide: [a calculadora de 1 minuto](https://jhonnysabino.github.io/planilhas-moedux/salario-acaba-antes-do-fim-do-mes.html) recebe saldo inicial, entrada e saída e devolve a data em que o saldo chega a zero — usando o mesmo motor de Projeção do Moedux, sem cadastro. A conta: `Saída − Entrada = déficit mensal`; `Saldo inicial ÷ déficit = meses até zerar`. Exemplo: R$ 3.000 / R$ 2.500 / R$ 3.500 → déficit de R$ 1.000 por mês (R$ 33 por dia) → cerca de 3 meses.
-
-## 13º salário 2026
-
-[**Planilha do 13º 2026: quanto você recebe e quando cai**](decimo-terceiro-2026.html) — as duas parcelas, o INSS e o IRRF de 2026, a tabela de líquido de R$ 1.621 a R$ 10.000 e o prazo da 2ª parcela (18/12, porque o dia 20 cai num domingo). O arquivo `.xlsx` calcula o proporcional e está logo abaixo, sem cadastro.
 
 ## Baixe direto (sem e-mail, sem cadastro)
 
