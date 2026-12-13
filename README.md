@@ -2,6 +2,12 @@
 
 Dez modelos em CSV, seis modelos Excel reais (`.xlsx`, com fórmulas vivas) e o Planner Financeiro 2027 em PDF, em português do Brasil, para organizar o dinheiro sem cadastro e sem planilha paga. Baixe, abra no Excel, LibreOffice ou Google Sheets — ou imprima o planner — e substitua os dados de exemplo pelos seus.
 
+## Planilha de controle financeiro pessoal grátis
+
+Baixe um arquivo Excel com fórmulas vivas para acompanhar **Entrada, Saída, saldo, Gasto Diário e uma estimativa do Mar Vermelho**. Download imediato, sem cadastro.
+
+[**Baixar a planilha de controle financeiro →**](https://www.moedux.com/planilhas/controle-financeiro-pessoal?utm_source=github&utm_medium=repo&utm_campaign=controle-financeiro-2026)
+
 ## 13º salário 2026: quanto chega líquido e quando cai
 
 Veja as duas parcelas com INSS e IRRF e calcule o seu proporcional. A planilha Excel grátis mostra quanto a 2ª parcela deixa e quantos meses do seu déficit ela cobre — sem cadastro. Em 2026, a 2ª parcela vence em **18 de dezembro** (o prazo legal cai no domingo, dia 20).
