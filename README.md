@@ -8,6 +8,15 @@ Baixe um arquivo Excel com fórmulas vivas para acompanhar **Entrada, Saída, sa
 
 [**Baixar a planilha de controle financeiro →**](https://www.moedux.com/planilhas/controle-financeiro-pessoal?utm_source=github&utm_medium=repo&utm_campaign=controle-financeiro-2026)
 
+## Veja o resultado antes de preencher qualquer coisa
+
+Se você quer saber apenas **quando seu dinheiro acaba**, use o exemplo de um clique — sem digitar números, sem cadastro:
+
+[**Ver a data do Mar Vermelho com dados de exemplo →**](https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github&utm_medium=repo&utm_campaign=amostra-mar-vermelho)
+
+Para usar seus próprios números na mesma página: [calcular meu Mar Vermelho](https://www.moedux.com/previa-mar-vermelho?utm_source=github&utm_medium=lead_magnet&utm_campaign=planilhas).
+
+
 ## 13º salário 2026: quanto chega líquido e quando cai
 
 Veja as duas parcelas com INSS e IRRF e calcule o seu proporcional. A planilha Excel grátis mostra quanto a 2ª parcela deixa e quantos meses do seu déficit ela cobre — sem cadastro. Em 2026, a 2ª parcela vence em **18 de dezembro** (o prazo legal cai no domingo, dia 20).
@@ -56,14 +65,6 @@ Antes da planilha, a pergunta que decide: [a calculadora de 1 minuto](https://jh
 | Reserva de emergência | Meta a partir da Despesa Fixa, quanto falta e aporte mensal | [planilha-reserva-de-emergencia.csv](planilha-reserva-de-emergencia.csv) · [ver modelo comentado](https://www.moedux.com/planilhas/reserva-de-emergencia?utm_source=github&utm_medium=lead_magnet&utm_campaign=reserva) |
 
 A planilha de controle financeiro também traz uma seção **Mar Vermelho** com uma estimativa simples: saldo inicial, entrada mensal e conta fixa mensal. É uma amostra — a data prevista depende de todos os seus lançamentos.
-
-## Veja o resultado antes de preencher qualquer coisa
-
-Se você quer saber apenas **quando seu dinheiro acaba**, use o exemplo de um clique — sem digitar números, sem cadastro:
-
-[**Ver a data do Mar Vermelho com dados de exemplo →**](https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github&utm_medium=lead_magnet&utm_campaign=exemplo-1clique)
-
-Para usar seus próprios números na mesma página: [calcular meu Mar Vermelho](https://www.moedux.com/previa-mar-vermelho?utm_source=github&utm_medium=lead_magnet&utm_campaign=planilhas).
 
 ## E se você quiser o diagnóstico completo
 
