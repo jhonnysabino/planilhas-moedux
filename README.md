@@ -23,6 +23,8 @@ Veja as duas parcelas com INSS e IRRF e calcule o seu proporcional. A planilha E
 
 [**Calcular meu 13º e baixar a planilha grátis →**](https://www.moedux.com/planilhas/decimo-terceiro?utm_source=github&utm_medium=repo&utm_campaign=13o-2026)
 
+Para servidores públicos, confira também o [calendário do 13º estadual e municipal](https://www.moedux.com/guias/decimo-terceiro-do-servidor-publico?utm_source=github&utm_medium=repo&utm_campaign=13o-servidor-publico-2026).
+
 ## Kit Financeiro 2027 completo
 
 Prefere baixar tudo de uma vez? O kit reúne **13 planilhas Excel**, o **Planner Financeiro 2027 em PDF** e o arquivo **Comece Aqui** — download imediato, sem cadastro nem cartão.
