@@ -21,7 +21,7 @@ Para usar seus próprios números na mesma página: [calcular meu Mar Vermelho](
 
 ## 13º salário 2026: quanto chega líquido e quando cai
 
-Veja as duas parcelas com INSS e IRRF e calcule o seu proporcional. A planilha Excel grátis mostra quanto a 2ª parcela deixa e quantos meses do seu déficit ela cobre — sem cadastro. Em 2026, a 2ª parcela vence em **18 de dezembro** (o prazo legal cai no domingo, dia 20).
+Veja as duas parcelas com INSS e IRRF e calcule o seu proporcional. A planilha Excel grátis mostra quanto a 2ª parcela deixa e quantos meses do seu déficit ela cobre — sem cadastro. Em 2026, a 2ª parcela venceu em **18 de dezembro** (o prazo legal de 20 de dezembro caiu no domingo).
 
 [**Calcular meu 13º e baixar a planilha grátis →**](https://www.moedux.com/planilhas/decimo-terceiro?utm_source=github&utm_medium=repo&utm_campaign=13o-2026)
 
