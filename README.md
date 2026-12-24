@@ -70,6 +70,21 @@ Antes da planilha, a pergunta que decide: [a calculadora de 1 minuto](https://jh
 
 A planilha de controle financeiro também traz uma seção **Mar Vermelho** com uma estimativa simples: saldo inicial, entrada mensal e conta fixa mensal. É uma amostra — a data prevista depende de todos os seus lançamentos.
 
+## Calculadoras e guias em GitHub Gists (grátis, sem cadastro)
+
+Os mesmos conteúdos das planilhas, publicados como GitHub Gists — copie e use direto:
+
+- [Gasto diário: 3 números para saber quantos dias seu dinheiro dura](https://gist.github.com/3bc2fef9a317c554964a2845eb23f687)
+- [Reserva de emergência em 2026: o cálculo honesto (e o erro que quase todo mundo comete)](https://gist.github.com/5522d98966f8d05c7da9923ec9043342)
+- [Quanto custa ter um filho por mês no Brasil? Faixas por idade (2026)](https://gist.github.com/5f272906d486e1ed4589fd6f1b80e991)
+- [13º da CLT em 18/12/2026: prazo, recibo e canais oficiais](https://gist.github.com/a1dff6c97d98f829556ce4437f3ce95f)
+- [13º salário 2026: calendário, tabela líquida por salário e quanto tempo o dinheiro dura](https://gist.github.com/3f9bd8a63e09f7b8357d35e6d45b4d7a)
+- [Quanto custa morar sozinho em 22 capitais (2026)](https://gist.github.com/0effbfe443bcd9695e8d7f8a485a951c)
+- [Salário mínimo 2027: projeção recalculada com INPC e PIB revisto](https://gist.github.com/90050e7c9d7fb7f5f7a251daf1031336)
+- [Em que dia o seu dinheiro acaba?](https://gist.github.com/f0a5ad7d4f3e9a135fda6b9a04eabd54)
+- [Rescisão, férias, Mar Vermelho e controles financeiros](https://gist.github.com/8e2a46d8947166f362cfaab7f3f7cee7)
+- [13th salary calculator widget (EN) for publishers](https://gist.github.com/b3bc314cf263ed1095aa20fd623b7002)
+
 ## E se você quiser o diagnóstico completo
 
 O [Moedux](https://www.moedux.com/?utm_source=github&utm_medium=lead_magnet&utm_campaign=planilhas) transforma transações, contas e estimativas em um diagnóstico legível e em uma próxima ação. O plano gratuito inclui 14 dias de teste, sem cartão.
