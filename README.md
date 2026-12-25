@@ -76,6 +76,7 @@ Os mesmos conteúdos das planilhas, publicados como GitHub Gists — copie e use
 
 - [Gasto diário: 3 números para saber quantos dias seu dinheiro dura](https://gist.github.com/3bc2fef9a317c554964a2845eb23f687)
 - [Cartão de crédito: mínimo vs. R$ 500 fixo — a esteira em números](https://gist.github.com/b0389cb44db21d0aa88015a1cf7219d0)
+- [Juros compostos: quanto R$ 500/mês viram em 10 e 20 anos? (conta aberta, 2026)](https://gist.github.com/jhonnysabino/49ed4502ad0289f0d3e0e8594f809cf8)
 - [Quanto tempo para quitar sua dívida? A matemática de sair da esteira (2026)](https://gist.github.com/jhonnysabino/a7665f87fc56c16ca943568d715d8c85)
 - [Reserva de emergência em 2026: o cálculo honesto (e o erro que quase todo mundo comete)](https://gist.github.com/5522d98966f8d05c7da9923ec9043342)
 - [Quanto custa ter um filho por mês no Brasil? Faixas por idade (2026)](https://gist.github.com/5f272906d486e1ed4589fd6f1b80e991)
