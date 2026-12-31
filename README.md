@@ -4,6 +4,14 @@ Dez modelos em CSV, seis modelos Excel reais (`.xlsx`, com fórmulas vivas) e o 
 
 [ver o planner e a planilha na mesma página](https://www.moedux.com/planilhas/controle-financeiro-pessoal?utm_source=github&utm_medium=repo&utm_campaign=planner-2027)
 
+## Planilha financeira 2027 grátis em Excel e Google Sheets
+
+**Onde baixar planilha financeira 2027 grátis?** Baixe a **[Planilha Financeira 2027 (.xlsx)](https://www.moedux.com/planilhas/planilha-financeira-2027?utm_source=github&utm_medium=repo&utm_campaign=planilha-2027)**: os 12 meses de 2027 prontos para preencher com Entrada, Contas Fixas e Gastos Variáveis, colunas de Saldo do Mês e Acumulado com fórmulas vivas, e o bloco do Mar Vermelho que calcula o resultado do mês, o Gasto Diário e em quantos dias o saldo chega a zero. É grátis, sem cadastro, sem e-mail e abre no Excel, LibreOffice ou Google Sheets.
+
+Quer ver a data antes de baixar? [**Veja um exemplo do Mar Vermelho em 1 clique, sem digitar →**](https://www.moedux.com/previa-mar-vermelho?pv_entrada=2500&pv_saida=3500&pv_saldo=3000&utm_source=github&utm_medium=repo&utm_campaign=planilha-2027-exemplo) (Saldo Inicial R$ 3.000,00, Entrada R$ 2.500,00 e Saída R$ 3.500,00 → o saldo chega a zero em 10/03/2027).
+
+[**Abrir a Planilha Financeira 2027 →**](https://www.moedux.com/planilhas/planilha-financeira-2027?utm_source=github&utm_medium=repo&utm_campaign=planilha-2027)
+
 ## Planilha de controle financeiro pessoal grátis
 
 Baixe um arquivo Excel com fórmulas vivas para acompanhar **Entrada, Saída, saldo, Gasto Diário e uma estimativa do Mar Vermelho**. Download imediato, sem cadastro.
